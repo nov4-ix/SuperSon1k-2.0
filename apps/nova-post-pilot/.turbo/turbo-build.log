@@ -1,0 +1,12 @@
+
+> @super-son1k/nova-post-pilot@1.0.0 build
+> tsc && vite build
+
+[1G[0K[36mvite v7.1.12 [32mbuilding for production...[36m[39m
+[2K[1Gtransforming (1) [2msrc/main.tsx[22m[2K[1Gtransforming (6) [2m../../node_modules/react/cjs/react.production.min.js[22m[2K[1Gtransforming (8) [2m../../node_modules/react/cjs/react-jsx-runtime.production.[2K[1G[33m../../node_modules/react-hot-toast/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "../../node_modules/react-hot-toast/dist/index.mjs" was ignored.[39m
+[2K[1Gtransforming (23) [2m../../node_modules/zod/v4/classic/external.js[22m[2K[1Gtransforming (1014) [2m../../node_modules/framer-motion/dist/es/components/Ani[2K[1Gtransforming (1022) [2m../../node_modules/lucide-react/dist/esm/icons/heart.js[2K[1Gtransforming (1829) [2m../../node_modules/framer-motion/dist/es/frameloop/batc[2K[1Gtransforming (1847) [2m../../node_modules/framer-motion/dist/es/components/Ani[2K[1Gtransforming (1954) [2m../../node_modules/framer-motion/dist/es/frameloop/rend[2K[1Gtransforming (1969) [2m../../node_modules/framer-motion/dist/es/render/dom/scr[2K[1Gtransforming (2035) [2m../../node_modules/framer-motion/dist/es/render/dom/scr[2K[1G[2K[1G[32m✓[39m 2037 modules transformed.
+[2K[1Grendering chunks (1)...[2K[1G[2K[1Gcomputing gzip size (0)...[2K[1Gcomputing gzip size (1)...[2K[1Gcomputing gzip size (2)...[2K[1Gcomputing gzip size (3)...[2K[1G[2mdist/[22m[32mindex.html                 [39m[1m[2m  0.46 kB[22m[1m[22m[2m │ gzip:   0.30 kB[22m
+[2mdist/[22m[2massets/[22m[35mindex-CFH3XUSf.css  [39m[1m[2m  0.35 kB[22m[1m[22m[2m │ gzip:   0.25 kB[22m
+[2mdist/[22m[2massets/[22m[36mindex-B-QR1FiP.js   [39m[1m[2m340.94 kB[22m[1m[22m[2m │ gzip: 109.06 kB[22m
+[32m✓ built in 37.69s[39m
+[1G[0K⠙[1G[0K

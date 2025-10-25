@@ -1,0 +1,12 @@
+
+> @super-son1k/ghost-studio@1.0.0 build
+> tsc && vite build
+
+[1G[0K[36mvite v7.1.12 [32mbuilding for production...[36m[39m
+[2K[1Gtransforming (1) [2msrc/main.tsx[22m[2K[1Gtransforming (7) [2m../../node_modules/react/index.js[22m[2K[1Gtransforming (16) [2m../../node_modules/react-hot-toast/dist/index.mjs[22m[2K[1G[33m../../node_modules/react-hot-toast/dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "../../node_modules/react-hot-toast/dist/index.mjs" was ignored.[39m
+[2K[1Gtransforming (18) [2m../../node_modules/framer-motion/dist/es/render/dom/motio[2K[1Gtransforming (1010) [2m../../node_modules/lucide-react/dist/esm/icons/heart.js[2K[1Gtransforming (1019) [2m../../node_modules/lucide-react/dist/esm/icons/heater.j[2K[1Gtransforming (1020) [2m../../node_modules/lucide-react/dist/esm/icons/hexagon.[2K[1Gtransforming (1793) [2m../../node_modules/lucide-react/dist/esm/icons/list-res[2K[1Gtransforming (1830) [2m../../node_modules/framer-motion/dist/es/animation/util[2K[1Gtransforming (1873) [2m../../node_modules/framer-motion/dist/es/animation/anim[2K[1Gtransforming (1897) [2m../../node_modules/react-dom/index.js[22m[2K[1Gtransforming (1948) [2m../../node_modules/framer-motion/dist/es/render/dom/scr[2K[1Gtransforming (1961) [2m../../node_modules/framer-motion/dist/es/render/dom/scr[2K[1G[32m✓[39m 1963 modules transformed.
+[2K[1Grendering chunks (1)...[2K[1G[2K[1Gcomputing gzip size (0)...[2K[1Gcomputing gzip size (1)...[2K[1Gcomputing gzip size (2)...[2K[1Gcomputing gzip size (3)...[2K[1G[2mdist/[22m[32mindex.html                 [39m[1m[2m  0.46 kB[22m[1m[22m[2m │ gzip:  0.30 kB[22m
+[2mdist/[22m[2massets/[22m[35mindex-CFH3XUSf.css  [39m[1m[2m  0.35 kB[22m[1m[22m[2m │ gzip:  0.25 kB[22m
+[2mdist/[22m[2massets/[22m[36mindex-ClelAIJK.js   [39m[1m[2m263.65 kB[22m[1m[22m[2m │ gzip: 86.08 kB[22m
+[32m✓ built in 37.88s[39m
+[1G[0K⠙[1G[0K
